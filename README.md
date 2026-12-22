@@ -12,19 +12,19 @@
 ---
 
 ## 🏛️ Project & Governance Overview
-Instinct Gate is an institutional-grade, containerized AI infrastructure gateway engineered to enforce **data lifecycle governance, resource allocation bounds, and automated safety fallback routing** right at the network boundary [INDEX]. 
+Instinct Gate is an institutional-grade, containerized AI infrastructure gateway engineered to enforce **data lifecycle governance, resource allocation bounds, and automated safety fallback routing** right at the network boundary. 
 
-By sitting between local, alignment-tuned open-source inference nodes running on your **AMD hardware runtime** and high-performance remote cloud clusters via Fireworks AI managed endpoints, the engine intelligently delegates incoming tasks based on real-time token footprint metrics, semantic reasoning triggers, and hardcoded compliance policies [INDEX].
+By sitting between local, alignment-tuned open-source inference nodes running on your **AMD hardware runtime** and high-performance remote cloud clusters via Fireworks AI managed endpoints, the engine intelligently delegates incoming tasks based on real-time token footprint metrics, semantic reasoning triggers, and hardcoded compliance policies.
 
-Instead of presenting an abstract AI wrapper app, Instinct Gate converts theoretical AI alignment principles—such as **UNESCO Ethics Guidelines** and **EU AI Act mandates**—into infrastructure-enforced software layers suitable for fellowships (like SPAR, One League, and AIAF) and enterprise software architectures alike [INDEX].
+Instead of presenting an abstract AI wrapper app, Instinct Gate converts theoretical AI alignment principles—such as **UNESCO Ethics Guidelines** and **EU AI Act mandates**—into infrastructure-enforced software layers suitable for fellowships (like SPAR, One League, and AIAF) and enterprise software architectures alike.
 
 ---
 
 ## 🏛️ Core Alignment Frameworks Enforced
 
-1. **Controlled Data Lifecycles (UNESCO AI Guidelines Art. 21):** Enforces strict temporal boundaries on data retention using an automated, cryptographic data-purging engine that scrubs log caches the second they cross corporate storage policies [INDEX].
-2. **System Robustness & Fail-Safe Redundancy (EU AI Act Title III):** Provides dynamic safety interceptors [INDEX]. If a prompt triggers content moderation alerts or downstream API failures occur, the gateway instantly routes traffic to an alignment-tuned model running locally on your hardware runtime [INDEX].
-3. **Observability & Auditing Ledger (Accountability Principle):** Outputs real-time JSON infrastructure telemetry (including token throughput, calculation outlays, and budget circuit breaker states) to feed persistent analytical dashboards [INDEX].
+1. **Controlled Data Lifecycles (UNESCO AI Guidelines Art. 21):** Enforces strict temporal boundaries on data retention using an automated, cryptographic data-purging engine that scrubs log caches the second they cross corporate storage policies.
+2. **System Robustness & Fail-Safe Redundancy (EU AI Act Title III):** Provides dynamic safety interceptors. If a prompt triggers content moderation alerts or downstream API failures occur, the gateway instantly routes traffic to an alignment-tuned model running locally on your hardware runtime.
+3. **Observability & Auditing Ledger (Accountability Principle):** Outputs real-time JSON infrastructure telemetry (including token throughput, calculation outlays, and budget circuit breaker states) to feed persistent analytical dashboards.
 
 ---
 
